@@ -14,7 +14,7 @@ apps:
   - key: web
     name: uptime-kuma
     image: louislam/uptime-kuma
-    tag: "2.5.12"
+    tag: "2.5.13"
     port: 3001
     # Answers 200 without signing in; / only redirects.
     health: /robots.txt
