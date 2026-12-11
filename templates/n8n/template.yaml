@@ -25,7 +25,7 @@ apps:
   - key: web
     name: n8n
     image: n8nio/n8n
-    tag: "3.5.1"
+    tag: "3.6.2"
     port: 5678
     health: /healthz
     domains:
